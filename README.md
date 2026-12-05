@@ -32,7 +32,6 @@ Changes to the suggested tables:
 3. **Project > Clean**.
 4. Right-click `src/application/Main.java` > **Run As > Java Application**.
 
-Optional: to hide the Java "restricted method" warning at startup, add `--enable-native-access=javafx.graphics` to the VM arguments in **Run Configurations**.
 
 ## Sample accounts
 
@@ -54,12 +53,11 @@ src/
     ├── dao/              DatabaseConnection, AccountDao, TransactionDao
     └── service/          AtmService, PinHasher
 database/                 campus_atm_db.sql, reset_concurrency.sql
-screenshots/              screenshots and concurrency test output
 ```
 
 ## Testing checklist
 
-Run in this order on a fresh database. Screenshots are in `screenshots/`.
+Run in this order on a fresh database. 
 
 | Test | Action | Expected result |
 |---|---|---|
