@@ -10,8 +10,7 @@ Educational simulation only: all accounts and PINs are fictional.
 | JDK | 25 |
 | JavaFX SDK | 25.0.5 |
 | MySQL Connector/J | 9.7.0 |
-| MySQL Server | **[fill in]** |
-| IDE | Eclipse (no Maven) |
+
 
 ## Database setup
 
