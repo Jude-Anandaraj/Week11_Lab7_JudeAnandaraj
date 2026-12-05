@@ -1,0 +1,13 @@
+/* Simple style for the ATM screens. */
+.root {
+    -fx-font-family: Arial;
+    -fx-background-color: #f4f7fa;
+}
+.button {
+    -fx-background-color: #245c92;
+    -fx-text-fill: white;
+    -fx-padding: 8 12;
+}
+.text-field, .password-field {
+    -fx-padding: 8;
+}
